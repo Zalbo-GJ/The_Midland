@@ -20,6 +20,19 @@
   </tr>
 </table>
 
+<h3 align="center">📸 Screens</h3>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/01-welcome.jpg"><img src="docs/screens/01-welcome.jpg" alt="Welcome: Full-screen hero"></a><br><b>Welcome</b><br><sub>Full-screen hero</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/02-find-a-stay.jpg"><img src="docs/screens/02-find-a-stay.jpg" alt="Find a stay: Search bar and featured resorts"></a><br><b>Find a stay</b><br><sub>Search bar and featured resorts</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/03-gallery.jpg"><img src="docs/screens/03-gallery.jpg" alt="Gallery: Photo grid of the hotels"></a><br><b>Gallery</b><br><sub>Photo grid of the hotels</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/04-booking.jpg"><img src="docs/screens/04-booking.jpg" alt="Booking: Room booking form saved to MySQL"></a><br><b>Booking</b><br><sub>Room booking form saved to MySQL</sub></td>
+  </tr>
+</table>
+
 <details>
 <summary><b>🧭 How it works</b></summary>
 
